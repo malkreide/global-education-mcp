@@ -1,0 +1,8 @@
+{
+  "workflow": "live-tests.yml",
+  "sources": [
+    "api.uis.unesco.org"
+  ],
+  "max_age_hours": 192,
+  "expected_cron": "23 4 * * 1"
+}
