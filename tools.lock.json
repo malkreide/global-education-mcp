@@ -1,6 +1,6 @@
 {
   "education_benchmark_countries": {
-    "hash": "65ab6913ccdde306cc1dc1da213f0830d4aef35ebbcc11f12a758e427c988d70",
+    "hash": "9428c10b3fc5b7217cfeb21a901d014be63e2c32e420dd0327e96d866fb90b54",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -23,14 +23,12 @@
                 },
                 "maxItems": 10,
                 "minItems": 2,
-                "title": "Country Codes",
                 "type": "array"
               },
               "focus": {
                 "default": "literacy",
                 "description": "Analysefokus: 'literacy' (Alphabetisierung), 'spending' (Ausgaben), 'completion' (Abschlüsse), 'teachers' (Lehrpersonen), 'enrollment' (Einschulungsraten).",
                 "pattern": "^(literacy|spending|completion|teachers|enrollment)$",
-                "title": "Focus",
                 "type": "string"
               }
             },
@@ -49,14 +47,13 @@
         "required": [
           "params"
         ],
-        "title": "education_benchmark_countriesArguments",
         "type": "object"
       },
       "name": "education_benchmark_countries"
     }
   },
   "oecd_get_education_indicator": {
-    "hash": "c583b3c26ab0c7963e9216afe2936b3266c2b395ad3a8638214c4772f11caf8c",
+    "hash": "15631fe04fb525da0e4dc4b2c96e300c752df8a57da54e5db6980d2bdac54cfc",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -86,14 +83,12 @@
                   }
                 ],
                 "default": null,
-                "description": "ISO 3166-1 Alpha-3 Ländercodes, z.B. ['CHE', 'DEU', 'FIN']. Ohne Angabe: alle verfügbaren Länder (kann grosse Datenmenge erzeugen).",
-                "title": "Countries"
+                "description": "ISO 3166-1 Alpha-3 Ländercodes, z.B. ['CHE', 'DEU', 'FIN']. Ohne Angabe: alle verfügbaren Länder (kann grosse Datenmenge erzeugen)."
               },
               "dataflow_id": {
                 "description": "OECD Dataflow-ID, z.B. 'EAG_FISC' (Ausgaben), 'EAG_ENRL' (Einschreibungen). Verfügbare IDs via oecd_list_education_datasets.",
                 "maxLength": 50,
                 "minLength": 3,
-                "title": "Dataflow Id",
                 "type": "string"
               },
               "end_period": {
@@ -107,8 +102,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Endzeitraum im SDMX-Format, z.B. '2022'.",
-                "title": "End Period"
+                "description": "Endzeitraum im SDMX-Format, z.B. '2022'."
               },
               "start_period": {
                 "anyOf": [
@@ -121,8 +115,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Startzeitraum im SDMX-Format, z.B. '2015' oder '2015-A'.",
-                "title": "Start Period"
+                "description": "Startzeitraum im SDMX-Format, z.B. '2015' oder '2015-A'."
               }
             },
             "required": [
@@ -140,14 +133,13 @@
         "required": [
           "params"
         ],
-        "title": "oecd_get_education_indicatorArguments",
         "type": "object"
       },
       "name": "oecd_get_education_indicator"
     }
   },
   "oecd_list_education_datasets": {
-    "hash": "f01c287061b3b2d3d890acef19c596a24652c88fd5b9106c0f69600ed3b01ab9",
+    "hash": "2b4a53aa4d887f61eac309beea3cbaf946e4c5e59bd267b57a6591a156d91a75",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -159,14 +151,13 @@
       "description": "Listet verfügbare OECD Education at a Glance Datensätze auf.\n\nEducation at a Glance ist das jährliche Referenzwerk der OECD für\ninternationale Bildungsvergleiche. Es umfasst 38 OECD-Länder plus Partner.\n\nAbgedeckte Themenbereiche:\n  - Bildungsbeteiligung und -abschlüsse (EAG_ENRL, EAG_GRAD_ENTR)\n  - Bildungsausgaben und Finanzierung (EAG_FISC)\n  - Lehrpersonal und Arbeitsbedingungen (EAG_PERS, EAG_PERS_SALARY)\n  - Bildungsrendite und Arbeitsmarkt (EAG_EMP_EDUC, EAG_EARN_RATIO)\n\nReturns:\n    Markdown-Liste der Datensätze mit Beschreibungen und Dataflow-IDs",
       "inputSchema": {
         "properties": {},
-        "title": "oecd_list_education_datasetsArguments",
         "type": "object"
       },
       "name": "oecd_list_education_datasets"
     }
   },
   "oecd_search_datasets": {
-    "hash": "0d677b2500cab6a9eee9df7e2e128b22124f7a7e882207a39721bf214f53e5bc",
+    "hash": "011d22659bd3db2d15880e5e17b8cf863bfb9b5308f8a6024c07fe2bbdd3356d",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -186,7 +177,6 @@
                 "description": "Suchbegriff für OECD-Datensätze, z.B. 'education', 'literacy', 'teachers'.",
                 "maxLength": 100,
                 "minLength": 2,
-                "title": "Keyword",
                 "type": "string"
               },
               "limit": {
@@ -194,7 +184,6 @@
                 "description": "Maximale Anzahl Ergebnisse.",
                 "maximum": 100,
                 "minimum": 1,
-                "title": "Limit",
                 "type": "integer"
               }
             },
@@ -213,14 +202,13 @@
         "required": [
           "params"
         ],
-        "title": "oecd_search_datasetsArguments",
         "type": "object"
       },
       "name": "oecd_search_datasets"
     }
   },
   "uis_compare_countries": {
-    "hash": "dd06d00c12b439d34bf258db28919622bf640a99cc43300a9b55a521cdec152d",
+    "hash": "038a6f21bcd517e2d445399ea8de4952862c112cdcfeb107615f21e373b5c315",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -243,14 +231,12 @@
                 },
                 "maxItems": 15,
                 "minItems": 2,
-                "title": "Country Codes",
                 "type": "array"
               },
               "indicator_id": {
                 "description": "Indikator-ID für den Vergleich, z.B. 'LR.AG15T99'.",
                 "maxLength": 100,
                 "minLength": 2,
-                "title": "Indicator Id",
                 "type": "string"
               },
               "year": {
@@ -265,8 +251,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Referenzjahr für den Vergleich (neueste verfügbare Daten wenn leer).",
-                "title": "Year"
+                "description": "Referenzjahr für den Vergleich (neueste verfügbare Daten wenn leer)."
               }
             },
             "required": [
@@ -285,14 +270,13 @@
         "required": [
           "params"
         ],
-        "title": "uis_compare_countriesArguments",
         "type": "object"
       },
       "name": "uis_compare_countries"
     }
   },
   "uis_country_education_profile": {
-    "hash": "6a412f3d0b431799c9eb4507e050f2f405a66d1f9324379bc18d2353d4b1dd8e",
+    "hash": "df95d6777f896f314f2331e77c790f7ed6d4d90a25af41151e56933cf49aa10e",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -312,13 +296,11 @@
                 "description": "ISO 3166-1 Alpha-3 Ländercode, z.B. 'CHE' für die Schweiz.",
                 "maxLength": 10,
                 "minLength": 2,
-                "title": "Country Code",
                 "type": "string"
               },
               "latest_year_only": {
                 "default": true,
                 "description": "True = nur neueste verfügbare Werte; False = Zeitreihe.",
-                "title": "Latest Year Only",
                 "type": "boolean"
               }
             },
@@ -337,14 +319,13 @@
         "required": [
           "params"
         ],
-        "title": "uis_country_education_profileArguments",
         "type": "object"
       },
       "name": "uis_country_education_profile"
     }
   },
   "uis_get_education_data": {
-    "hash": "a265bd1b755b04b6b60cdec43321406a38a168c8d4684e5b1de8c99015bd1caf",
+    "hash": "6385efc5f1c354d6e89ec8b559f4c86f0a27557426d0eedacba8b85d7be92a0e",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -372,8 +353,7 @@
                   }
                 ],
                 "default": null,
-                "description": "ISO 3166-1 Alpha-3 Ländercode, z.B. 'CHE', 'DEU', 'AUT'. Ohne Angabe werden alle Länder zurückgegeben (kann gross sein).",
-                "title": "Country Code"
+                "description": "ISO 3166-1 Alpha-3 Ländercode, z.B. 'CHE', 'DEU', 'AUT'. Ohne Angabe werden alle Länder zurückgegeben (kann gross sein)."
               },
               "end_year": {
                 "anyOf": [
@@ -387,14 +367,12 @@
                   }
                 ],
                 "default": null,
-                "description": "Endjahr der Zeitreihe, z.B. 2023.",
-                "title": "End Year"
+                "description": "Endjahr der Zeitreihe, z.B. 2023."
               },
               "indicator_id": {
                 "description": "Indikator-ID, z.B. 'LR.AG15T99' (Alphabetisierung), 'CR.1' (Primarabschluss), 'XGDP.FSGOV' (Bildungsausgaben % BIP). Bekannte IDs via uis_list_indicators abrufen.",
                 "maxLength": 100,
                 "minLength": 2,
-                "title": "Indicator Id",
                 "type": "string"
               },
               "start_year": {
@@ -409,8 +387,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Startjahr der Zeitreihe, z.B. 2010.",
-                "title": "Start Year"
+                "description": "Startjahr der Zeitreihe, z.B. 2010."
               }
             },
             "required": [
@@ -428,14 +405,13 @@
         "required": [
           "params"
         ],
-        "title": "uis_get_education_dataArguments",
         "type": "object"
       },
       "name": "uis_get_education_data"
     }
   },
   "uis_list_countries": {
-    "hash": "f2b0d92326e72e772792cd3671ea2b3188a99e82046390a0b51ac215ea7473c3",
+    "hash": "7279b3539f2c73df33c3e2246e203242ff6595da77693cb89a761bf752f02bb6",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -462,8 +438,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Typ der Einheit: 'NATIONAL' (241 Länder) oder 'REGIONAL' (221 Aggregate). Das sind die beiden Werte, die die Quelle am 2026-08-08 führte; 'COUNTRY'/'REGION'/'SDG_REGION' standen hier, gibt es dort aber nicht.",
-                "title": "Entity Type"
+                "description": "Typ der Einheit: 'NATIONAL' (241 Länder) oder 'REGIONAL' (221 Aggregate). Das sind die beiden Werte, die die Quelle am 2026-08-08 führte; 'COUNTRY'/'REGION'/'SDG_REGION' standen hier, gibt es dort aber nicht."
               },
               "search": {
                 "anyOf": [
@@ -476,8 +451,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Filter nach Land- oder Regionsname (z.B. 'Switzerland', 'Europe').",
-                "title": "Search"
+                "description": "Filter nach Land- oder Regionsname (z.B. 'Switzerland', 'Europe')."
               }
             },
             "title": "UISGeoUnitsInput",
@@ -492,14 +466,13 @@
         "required": [
           "params"
         ],
-        "title": "uis_list_countriesArguments",
         "type": "object"
       },
       "name": "uis_list_countries"
     }
   },
   "uis_list_indicators": {
-    "hash": "ddef6ec497d372c77feb8d9bfb84ac2c9fc3929a6275d27e4b4b2f23591c6898",
+    "hash": "59b7457d2ad06c5a6fb92aedabb1fb924d20debfda7823d019f2b2962cb9ead5",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -520,7 +493,6 @@
                 "description": "Maximale Anzahl zurückgegebener Indikatoren.",
                 "maximum": 500,
                 "minimum": 1,
-                "title": "Limit",
                 "type": "integer"
               },
               "search": {
@@ -534,8 +506,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Freitextsuche in Indikatorname und -beschreibung.",
-                "title": "Search"
+                "description": "Freitextsuche in Indikatorname und -beschreibung."
               },
               "theme": {
                 "anyOf": [
@@ -548,8 +519,7 @@
                   }
                 ],
                 "default": null,
-                "description": "Filter nach Thema, z.B. 'EDUCATION', 'SCIENCE', 'CULTURE'. Ohne Angabe werden alle Themen zurückgegeben.",
-                "title": "Theme"
+                "description": "Filter nach Thema, z.B. 'EDUCATION', 'SCIENCE', 'CULTURE'. Ohne Angabe werden alle Themen zurückgegeben."
               }
             },
             "title": "UISIndicatorsInput",
@@ -564,14 +534,13 @@
         "required": [
           "params"
         ],
-        "title": "uis_list_indicatorsArguments",
         "type": "object"
       },
       "name": "uis_list_indicators"
     }
   },
   "uis_list_versions": {
-    "hash": "60f8e7d80ee87cbeb0c5c83122532c0bb0326012f4f9b2ac486e90e6c4f6820c",
+    "hash": "ef0baee6b251e692d066004e7c1f9fb55450a4805db897bc6ee327579cdd6b7f",
     "signature": {
       "annotations": {
         "destructiveHint": false,
@@ -583,7 +552,6 @@
       "description": "Listet verfügbare Versionen der UNESCO UIS-Datenbank auf.\n\nDie UIS veröffentlicht mehrmals jährlich neue Datenversionen.\nNützlich um sicherzustellen, dass mit den neuesten Daten gearbeitet wird.\n\nReturns:\n    Markdown-Liste mit Versionsbezeichnungen und Publikationsdaten",
       "inputSchema": {
         "properties": {},
-        "title": "uis_list_versionsArguments",
         "type": "object"
       },
       "name": "uis_list_versions"

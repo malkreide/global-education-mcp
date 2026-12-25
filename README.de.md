@@ -355,7 +355,7 @@ Verbindliche Klassifikation für den Einsatz im Schulamt der Stadt Zürich.
 | Komponente | Unterstützte Version |
 |---|---|
 | MCP Protocol | 2024-11-05 |
-| MCP Python SDK | `>=1.0.0,<2.0.0` |
+| MCP Python SDK | `>=2.4.0,<3` |
 | Python | 3.11, 3.12, 3.13 |
 | `httpx` | `>=0.27.0,<1.0.0` |
 | `pydantic` | `>=2.0.0,<3.0.0` |
