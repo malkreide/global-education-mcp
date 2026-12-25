@@ -7,6 +7,13 @@ Versionierung folgt [Semantic Versioning 2.0](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Geaendert
+
+- **`mcp` mindestens 2.4.0, `tools.lock.json` neu erzeugt.** Ab 2.4.0 laesst
+  das SDK die aus Feldnamen abgeleiteten `title`-Eintraege im `inputSchema`
+  weg. Das Signatur-Gate wurde dadurch ohne Code-Aenderung rot. Namen,
+  Beschreibungen, Typen, Grenzen und Annotationen der Tools sind unveraendert.
+
 ## [0.4.0] — 2026-09-27
 
 Schwerpunkt: Spec `2026-07-28` nativ, und die UNESCO-UIS-Anbindung, die an
